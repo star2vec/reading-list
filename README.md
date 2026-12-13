@@ -149,6 +149,10 @@ Activations are very malleable: an outside attacker optimizes inputs or trains a
 
 A model can be taught to hide a certain concept from being picked up by a probe from its internals whenever told “You are being probed for {concept}”: it mostly stayed specific to the meaning (the model will also evade on concepts closely related, like German and Finnish), and to do this, the model was fine-tuned on 11 harmless concepts (like languages, HTML, jokes, that also served as selectivity checks), and then this hiding ability was transferred to unseen (mostly, because the activations were checked at layer 12 for both training and testing) probes, where it successfully (at a fixed 1% false positive threshold) evaded deception and harmfulness probes, trained afterwards on the frozen model.
 
+* [Shaping & Monitoring Models through their Internal Representations](https://arxiv.org/abs/2611.07071)
+
+Mechanistic shaping addresses the issue of models solving a task without doing it the intended way (“right for the wrong reasons”) by identifying the direction of the unwanted concept (which was best estimated by the difference of means) and adding a penalty during training if the model uses or expresses it; because training against a probe can break it, the authors provide a framework that considers issues such as the concept escaping monitoring (moving to a new linear direction, getting partly erased or hiding in a nonlinear manner) and found that the concept stayed readable, mostly by a retrained probe; this method fixed shortcuts in vision models, prevented sycophancy and stopped reward hacking, while keeping the performance from training.
+
 ## Steering
 
 * [Persona Vectors: Monitoring and Controlling Character Traits in Language Models](https://arxiv.org/pdf/2507.21509)
