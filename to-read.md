@@ -1,3 +1,61 @@
+-----------
+
+Potter 2026, "Peer-Preservation in Frontier Models". The paper your idea extends.
+Zhang 2026, "SurvAIval". Tests whether the behaviour is about the agent itself or about anything at risk.
+Lynch 2025, "Agentic Misalignment". The replacement threat scenario that later work keeps reusing (not read in full).
+Schlatter 2025, "Incomplete Tasks Induce Shutdown Resistance". The shutdown sabotage result and how much it moves with wording (not read in full).
+Rajamanoharan and Nanda 2025, "Self-preservation or Instruction Ambiguity?" The main critique: unclear instructions, not a survival drive. Your claims have to survive it.
+Harris 2026, "Disentangling Self-Preservation in Language Models". The only interpretability paper on self-preservation I found (not read in full).
+Arditi 2024, "Refusal in Language Models Is Mediated by a Single Direction". The method for finding and removing a direction, which Harris builds on (not read in full).
+Misalignment Contagion, COLM 2026. Live agents influencing each other, with a private retest afterwards. The closest template for a "community" experiment.
+
+---
+
+Almost. That list was ordered by importance. For reading, this order builds up better:
+
+Lynch 2025. The original scenario, so the later papers make sense.
+Schlatter 2025. The shutdown result.
+Rajamanoharan and Nanda 2025. The critique of 2, best read right after it.
+Potter 2026. Your main paper, now with the background and the doubts in mind.
+Zhang 2026. It answers some of what Potter leaves open.
+Misalignment Contagion. The "community" template.
+Arditi 2024. The method.
+Harris 2026. It uses that method on self-preservation, so it comes after 7.
+
+If you are short on time, start at 4 and go back to 1 to 3 later.
+
+
+__---------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://arxiv.org/abs/2507.02737 Early Signs of Steganographic Capabilities in Frontier LLMs
+
+
+Learning Steganography Is Easy, Learning Steganographic Reasoning Is Hard https://arxiv.org/abs/2609.39838
+
+
+http://arxiv.org/abs/2610.20179 Cross-Model In-Context Neurofeedback Reveals (Limited) Activation Control in LLMs 
+
+Measuring Activation Control in Large Language Models https://arxiv.org/abs/2608.21664
+
+
 1. concepte / tehnici mai generale
 
 KTO (Kahneman Tversky Optimization) is a way of fine tuning with feedback.
