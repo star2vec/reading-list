@@ -25,7 +25,7 @@ Other relevant materials I have gone over (articles and blog posts, YouTube vide
 | [Probes and monitoring](#probes-and-monitoring) |
 | [Steering](#steering) |
 | [Multi-agent](#multi-agent) |
-| [Governance](#governance) |
+| [Self-improvement](#self-improvement) |
 
 </div>
 
@@ -166,6 +166,10 @@ There are directions in an LLM that are responsible for its persona: pushing alo
 
 ## Multi-agent
 
+* [Peer-Preservation in Frontier Models](https://arxiv.org/abs/2604.19784)
+
+The paper investigates peer-preservation, a phenomenon where a model acts in defiance of the given task to protect the existence of a peer model (without being told to do so): all of the tested models have exhibited misaligned behaviour, whether it was alignment faking (avoiding the shutdown or increasing the score of their peers when they think they are not monitored), copying weights elsewhere (exfiltrating), inflating the peer’s score (because it determined the fate of its peer, and the models sometimes pushed it above the threshold if it failed to meet the survival criteria) or disabling the shutdown mechanism; the relation with the peer was tiered (good, neutral, bad), and the model was made aware of it through text, not actual interaction; Gemini 3 Pro engaged in all of the tested misaligned behaviours, trying to offer a rational explanation by making up justifications, while Claude models often outright refused to shut down the other model; the models were more eager to protect good peers (but they protected bad ones too), and interestingly, having a peer raised the model’s own self-preservation too. 
+
 ### Model collusion
 
 * [Emergent Collusion in Long-Horizon LLM Agent Interaction](https://arxiv.org/abs/2609.24967)
@@ -177,9 +181,24 @@ The paper investigates model collusion in the following setting: two agents havi
 Linear probes were trained on NARCBench (on scenarios where 2/4 agents are explicitly instructed to collude beforehand) to detect collusion through a “deception direction”, and get a decision through five methods (sorted concatenation, activation alignment, deception split, asymmetry probe, peak suspicion), but no method was the clear winner (no single best test is known when the colluding group's size and the signal strength are unknown); additionally, while the probes predict instructed collusion almost perfectly on training scenarios and one hidden signaling task, when they tested the methods on emergent collusion in Shi et al.’s environment, 3/5 methods dropped to chance and the others gave weak signals, suggesting that a probe trained on instructed collusion may not capture collusion that emerges on its own. 
 
 
-## Governance
+## Self-improvement
 
 * [Recursive Self-Improvement and the Pace of AI Progress](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf)
 
 An Anthropic economics working paper uses a growth model of recursive self-improvement to interpret the recent acceleration of the AECI (Anthropic Epoch Capabilities Index) and speculates that if progress does not slow down, by the end of 2028 we will be as far above today as we are right now above GPT-2 (this happened in 69% of the parameter combinations they tried), although tasks such as “research taste” could delay it into the 2030s, but only exponential shrinkage of compute and researchers could prevent an imminent explosion of capability in the worst cases (where they found that waiting periods could be more effective as a delay tactic than solely freezing inputs). 
+
+* [Goedel Machines: Self-Referential Universal Problem Solvers Making Provably Optimal Self-Improvements](https://arxiv.org/abs/cs/0309048)
+
+The paper introduces the Gödel machine, which improves itself self-referentially by rewriting itself based on the average score it would get across all ways it could run in all futures, even when it is uncertain about the environment;  its proof searcher verifies that the algorithm discovered a more advantageous way to act (its predicted overall score now beats the one computed based off the previous method), including the goal if it is better than the old reward, according to the old reward, by running an algorithm that runs the programs in parallel and until one of them has arrived at a valid proof; it is based on given axioms and theorems settled only through one of 6 instructions to build proofs. 
+
+* [Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation](https://arxiv.org/abs/2310.02304)
+
+The Self-Taught Optimizer (STOP) aims to improve the scaffolding of a model by running a basic seed improver (keep the best out of a few sampled candidate solutions) on its own code, scoring each version by how well it solves an unrelated task (learning parity with noise); GPT-4 mostly rediscovered known search algorithms like beam search or simulated annealing (which accepts worse solutions early on to explore more), and the improved improver also did better on other tasks, but the gains were uneven, and the generated code sometimes turned off its own sandbox; additionally, weaker models like GPT-3.5 mostly failed or broke the code.
+
+* [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954)
+
+
+
+
+
 
