@@ -1,7 +1,10 @@
+Model collapse (Shumailov et al., 2024): careless training on model-generated content causes irreversible defects, and the tails of the original data disappear. https://www.nature.com/articles/s41586-024-07566-y repository.cam.ac.uk
+
+
 -----------
 
-Potter 2026, "Peer-Preservation in Frontier Models". The paper your idea extends.
 Zhang 2026, "SurvAIval". Tests whether the behaviour is about the agent itself or about anything at risk.
+
 Lynch 2025, "Agentic Misalignment". The replacement threat scenario that later work keeps reusing (not read in full).
 Schlatter 2025, "Incomplete Tasks Induce Shutdown Resistance". The shutdown sabotage result and how much it moves with wording (not read in full).
 Rajamanoharan and Nanda 2025, "Self-preservation or Instruction Ambiguity?" The main critique: unclear instructions, not a survival drive. Your claims have to survive it.
