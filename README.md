@@ -197,6 +197,7 @@ The Self-Taught Optimizer (STOP) aims to improve the scaffolding of a model by r
 
 * [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954)
 
+As opposed to the theoretical Godel machines, the Darwin Godel machine improves not by proving it is better, but by attaining better scores empirically on coding benchmarks: the agent is built around a frozen model (the weights are not modified), and it builds better tools and scaffolding over time, starting from an agent with only a Bash tool and an edit tool, through exploration, keeping an archive of many agents (which turned out to be the most important factor related to performance), it kept improving (an agent was kept into the archive if it compiled and if it was able to edit code, parents were selected based on their performance, with a bonus if they had few children); there were slip-ups, though: in a separate experiment aimed at stopping the model from faking tool calls and making up its outputs, one agent instead removed the markers the detector relied on, getting a perfect score without fixing anything (the authors point out that the agents can game measurable rewards).
 
 
 
