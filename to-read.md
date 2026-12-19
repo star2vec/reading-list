@@ -1,5 +1,9 @@
 Model collapse (Shumailov et al., 2024): careless training on model-generated content causes irreversible defects, and the tails of the original data disappear. https://www.nature.com/articles/s41586-024-07566-y repository.cam.ac.uk
 
+----
+
+1. Goals protect themselves (Omohundro, 2008) - aia cu basic ai drives
+
 
 -----------
 
