@@ -4,8 +4,16 @@ Model collapse (Shumailov et al., 2024): careless training on model-generated co
 
 1. Goals protect themselves (Omohundro, 2008) - aia cu basic ai drives
 
+-----
+best of N jailbreak: https://arxiv.org/abs/2412.03556
 
 -----------
+
+eliciting latent knowledge?? https://docs.google.com/document/d/1WwsnJQstPq91_Yh-Ch2XRL8H_EpsnjrC1dwZXR37PC8/edit?tab=t.0#heading=h.kkaua0hwmp1d 
+
+https://ai-alignment.com/eliciting-latent-knowledge-f977478608fc
+
+----
 
 Zhang 2026, "SurvAIval". Tests whether the behaviour is about the agent itself or about anything at risk.
 
