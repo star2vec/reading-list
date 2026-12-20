@@ -1,3 +1,6 @@
+https://www.lesswrong.com/posts/NfFST5Mio7BCAQHPA/an-extremely-opinionated-annotated-list-of-my-f
+
+
 Model collapse (Shumailov et al., 2024): careless training on model-generated content causes irreversible defects, and the tails of the original data disappear. https://www.nature.com/articles/s41586-024-07566-y repository.cam.ac.uk
 
 ----
@@ -15,7 +18,7 @@ https://ai-alignment.com/eliciting-latent-knowledge-f977478608fc
 
 Zhang 2026, "SurvAIval". Tests whether the behaviour is about the agent itself or about anything at risk.
 
-Lynch 2025, "Agentic Misalignment". The replacement threat scenario that later work keeps reusing (not read in full).
+
 Schlatter 2025, "Incomplete Tasks Induce Shutdown Resistance". The shutdown sabotage result and how much it moves with wording (not read in full).
 Rajamanoharan and Nanda 2025, "Self-preservation or Instruction Ambiguity?" The main critique: unclear instructions, not a survival drive. Your claims have to survive it.
 Harris 2026, "Disentangling Self-Preservation in Language Models". The only interpretability paper on self-preservation I found (not read in full).
@@ -26,7 +29,6 @@ Misalignment Contagion, COLM 2026. Live agents influencing each other, with a pr
 
 Almost. That list was ordered by importance. For reading, this order builds up better:
 
-Lynch 2025. The original scenario, so the later papers make sense.
 Schlatter 2025. The shutdown result.
 Rajamanoharan and Nanda 2025. The critique of 2, best read right after it.
 Potter 2026. Your main paper, now with the background and the doubts in mind.
@@ -39,22 +41,6 @@ If you are short on time, start at 4 and go back to 1 to 3 later.
 
 
 __---------------------------
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
