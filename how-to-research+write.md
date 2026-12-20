@@ -2,6 +2,9 @@ https://ethanperez.net/easy-paper-writing-tips/
 
 https://www.lesswrong.com/posts/i3b9uQfjJjJkwZF4f/tips-on-empirical-research-slides
 
+https://www.lesswrong.com/s/5GT3yoYM9gRmMEKqL/p/hjMy4ZxS5ogA9cTYK
+
+
 https://github.com/safety-research/safety-examples
 
 https://github.com/UKGovernmentBEIS/inspect_ai
