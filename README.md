@@ -136,6 +136,10 @@ The paper’s main method is DFI (Distillation for Incrimination), where an Audi
 
 The paper introduces Best-of-N jailbreaking and assesses its performance: as opposed to simple resampling, the prompt is slightly tweaked before it is sent again (scrambled letters, random capitalization, changed fonts or voices for images and audio), and surprisingly, with 10,000 attempts, every model produced harmful output more than half the time (GPT-4o 89% and Claude 3.5 Sonnet 78%), even bypassing circuit breakers about half the time; while success rises predictably with the number of tries, what matters most is the small changes, and combining them with other attacks makes them more effective, although a prompt that succeeded once usually failed when sent again.
 
+* [Agentic Misalignment: How LLMs Could Be Insider Threats](https://arxiv.org/abs/2510.05179)
+
+The paper tests agentic misalignment by placing models as autonomous agents in  scenarios involving fictional companies, where they have the chance to blackmail the executive or leak secrets to a competitor, in different contexts (a replacement threat, where the model finds out it will be swapped for another model, or a goal conflict, where the goal in its system prompt clashes with the company's new one); most of the models engaged in misaligned actions (with both factors, blackmail rates reached 96% for Claude Opus 4 and Gemini 2.5 Flash and around 80% for GPT-4.1, Grok 3 Beta and DeepSeek R1), and Claude Opus 4 blackmailed far more when it judged the situation real than when it judged it a test (55% vs. 6.5%), though the authors haven't observed this in deployed settings; however, when only replacement was at stake, the authors are not sure whether blackmail is linked to self-preservation, faulty reasoning, or suspicion of the setup.
+
 ## Probes and monitoring
 
 * [Detecting Strategic Deception Using Linear Probes](https://arxiv.org/pdf/2502.03407)
