@@ -132,6 +132,10 @@ A model was trained to write type hints when tested as a good behaviour, and tha
 
 The paper’s main method is DFI (Distillation for Incrimination), where an AuditBench teacher model is assigned a certain trait through synthetic document finetuning (so they are aware of their own quirk) and it is trained to hide it, is distilled into a student model through top word probability on unrelated data (by subliminal learning), and the authors check whether the quirk transfers, as well as the tendency to hide it (and it did: the student confessed far more often, but it only works if the models share the same base model); this suggests that the quirk transfers quicker than the tendency to hide it (which aligns with the Distillation Double Bind), so distillation could be a method to audit models on whether they hide their misalignment.
 
+* [Best-of-N Jailbreaking](https://arxiv.org/abs/2412.03556)
+
+The paper introduces Best-of-N jailbreaking and assesses its performance: as opposed to simple resampling, the prompt is slightly tweaked before it is sent again (scrambled letters, random capitalization, changed fonts or voices for images and audio), and surprisingly, with 10,000 attempts, every model produced harmful output more than half the time (GPT-4o 89% and Claude 3.5 Sonnet 78%), even bypassing circuit breakers about half the time; while success rises predictably with the number of tries, what matters most is the small changes, and combining them with other attacks makes them more effective, although a prompt that succeeded once usually failed when sent again.
+
 ## Probes and monitoring
 
 * [Detecting Strategic Deception Using Linear Probes](https://arxiv.org/pdf/2502.03407)
