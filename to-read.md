@@ -1,3 +1,8 @@
+How to use and interpret activation patching: https://arxiv.org/abs/2404.15255 de ka neel nanda
+
+
+--
+
 https://www.lesswrong.com/posts/NfFST5Mio7BCAQHPA/an-extremely-opinionated-annotated-list-of-my-f
 
 
