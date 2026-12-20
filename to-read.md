@@ -4,8 +4,6 @@ Model collapse (Shumailov et al., 2024): careless training on model-generated co
 
 1. Goals protect themselves (Omohundro, 2008) - aia cu basic ai drives
 
------
-best of N jailbreak: https://arxiv.org/abs/2412.03556
 
 -----------
 
