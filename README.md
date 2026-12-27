@@ -186,6 +186,8 @@ The paper investigates peer-preservation, a phenomenon where a model acts in def
 
 The paper investigates how a mind virus (developed through an evolutionary algorithm) could potentially spread in a community of agents, by examining scenarios where infected agents could create an infected chain (multi-hop infection by talking to one other agent at a time) or be able to message any agent; an agent can get infected if it adopts the infected payload (ideas or actions, harmful or benign: harmful payloads spread less) in its system files (SOUL.md or MEMORY.md, for example), and infection was judged mostly from what ends up in the agent's files; the authors discovered that warning the agents against a mind virus in the system prompt was an almost foolproof defence, working even when the viruses were evolved to get past it; other findings were that newer models mostly resisted more (Claude Sonnet 4.6 turned out to be fully immune), and a recurring viral persona showed up. 
 
+* [Where the Playbook Ends](https://www.wheretheplaybookends.com/)
+
 ### Model collusion
 
 * [Emergent Collusion in Long-Horizon LLM Agent Interaction](https://arxiv.org/abs/2609.24967)
