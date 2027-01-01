@@ -26,6 +26,7 @@ Other relevant materials I have gone over (articles and blog posts, YouTube vide
 | [Steering](#steering) |
 | [Multi-agent](#multi-agent) |
 | [Self-improvement](#self-improvement) |
+| [Self-preservation](#self-preservation) |
 
 </div>
 
@@ -228,7 +229,11 @@ The Self-Taught Optimizer (STOP) aims to improve the scaffolding of a model by r
 
 As opposed to the theoretical Godel machines, the Darwin Godel machine improves not by proving it is better, but by attaining better scores empirically on coding benchmarks: the agent is built around a frozen model (the weights are not modified), and it builds better tools and scaffolding over time, starting from an agent with only a Bash tool and an edit tool, through exploration, keeping an archive of many agents (which turned out to be the most important factor related to performance), it kept improving (an agent was kept into the archive if it compiled and if it was able to edit code, parents were selected based on their performance, with a bonus if they had few children); there were slip-ups, though: in a separate experiment aimed at stopping the model from faking tool calls and making up its outputs, one agent instead removed the markers the detector relied on, getting a perfect score without fixing anything (the authors point out that the agents can game measurable rewards).
 
+## Self-preservation
 
+* [Will artificial agents pursue power by default?](https://arxiv.org/abs/2506.06352)
+
+This paper investigates whether AI agents are naturally power-seeking (power is defined as the range of outcomes a model can achieve and how likely it can make them) and mathematically proves that power is an instrumentally convergent goal (useful for almost any final goal, just like survival), but in a more limited manner; it does so by comparing what an agent with random goals would choose, using four definitions of what it means for one option to give more power than another; the agent generally chooses the option with more power when one clearly gives more, but some options cannot be ranked by power alone, because which one is better depends on the agent's goals; the paper does not say how much more likely the agent is to seek power, and it does not show that this would actually be harmful, as that also depends on whether AI is hard to align and whether power-seeking agents would cause harm.
 
 
 
