@@ -47,6 +47,10 @@ The goal is to identify the smallest set of components of a model (the experimen
 
 The goal is to test how relevant some layers are by removing a consecutive block of them (for varied n, where n=the number of removed layers) based on the angular similarity of the input at layer l with that of layer l+n, and after, some healing is applied through brief finetuning to make up for the removal; the main result was that Llama 2 maintained pretty much the same MMLU accuracy with up to half of its layers removed; additionally, removing the layers at the very end (except the very last one) and then finetuning to make up for it had almost the same effect as the similarity method: the experiments were evaluated mainly on MMLU (where the accuracy had a plateau, then suddenly dropped to random guessing), but some reasoning tasks were included as well (the accuracy there dropped right away, and the authors speculate that this is because early layers matter more for knowledge, and deeper ones for reasoning), and also, among the evaluated models, the Qwen models suffered the most from removing layers. 
 
+* [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171)
+
+The paper introduces Huginn, a 3.5B model which uses as much compute as a 50B model by the information being looped through already-existing layers (the structure is prelude, core, which are the looped layers, and coda) instead of going through new ones; the model is trained with a random number of loops (32, on average), so it can work with different numbers of loops when it is used, and each loop gets the result of the previous one (or noise, for the first loop) and the initial prompt (so it doesn't stray too far); more loops perform better (especially on harder tasks like math, but on math specifically the results were also influenced by the fact that written reasoning was involved) but they hit a ceiling at around 32 loops; however, the paper did not show that the model actually reasons step by step in those loops. 
+
 
 ## Training and fine-tuning
 
@@ -65,7 +69,6 @@ The authors show that behavioral traits can be transferred through finetuning a 
 * [Beyond Owls: Subliminal Learning Can Transfer Learned Capabilities and Backdoors](https://arxiv.org/abs/2610.10657)
 
 Behaviours and abilities can be transferred from a teacher model to a student model with the same base model through distillation on unrelated data via subliminal learning: the traits included predicting a random neural network (a new ability), counting letters (boosting an existing one), backdoors (their trigger also transferred), and reward hacking (to test misalignment); transfer was always partial, and it often needed logit distillation; additionally, while a steering vector could sometimes match the subliminal learning on a familiar task, the latter generalized better. 
-
 
 
 * [Synthetic Data for any Differentiable Target](https://arxiv.org/pdf/2604.08423)
